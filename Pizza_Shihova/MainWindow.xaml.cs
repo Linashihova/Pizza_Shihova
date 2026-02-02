@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -20,9 +21,16 @@ namespace Pizza_Shihova
     /// </summary>
     public partial class MainWindow : Window
     {
+        public static string localPath = Directory.GetCurrentDirectory();
         public MainWindow()
         {
             InitializeComponent();
+            OpenPages(new Layouts.Main());
+        }
+
+        public void OpenPages(Page openPage)
+        {
+                frame.Navigate(openPage);
         }
     }
 }

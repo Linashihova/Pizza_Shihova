@@ -13,7 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace Pizza_Shihova
+namespace Pizza_Shihova.Layouts
 {
     /// <summary>
     /// Логика взаимодействия для Main.xaml
